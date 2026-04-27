@@ -1,0 +1,182 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: botpanel_db_cf
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: botpanel
+      POSTGRES_USER: botpanel
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-secure_password_123}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - botpanel_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U botpanel"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: botpanel_redis_cf
+    restart: unless-stopped
+    command: redis-server --appendonly yes --requirepass ${REDIS_PASSWORD:-redis_password_123}
+    volumes:
+      - redis_data:/data
+    networks:
+      - botpanel_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "--raw", "incr", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  # Main Bot Panel Application (localhost:8080)
+  botpanel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: botpanel_app_cf
+    restart: unless-stopped
+    environment:
+      - DATABASE_URL=postgresql://botpanel:${DB_PASSWORD:-secure_password_123}@postgres:5432/botpanel
+      - REDIS_URL=redis://:${REDIS_PASSWORD:-redis_password_123}@redis:6379/0
+      - SECRET_KEY=${SECRET_KEY:-super_secret_key_change_in_production}
+      - FORCE_HTTPS=false
+      - CORS_ORIGINS=${CLOUDFLARE_DOMAIN:-https://botpanel.yourdomain.com}
+      - CLIENT_BOT_QUOTA=${CLIENT_BOT_QUOTA:-5}
+      - BOT_PANEL_HOME=/app
+      - PM2_HOME=/app/.pm2
+      - FLASK_ENV=production
+      - FLASK_RUN_HOST=0.0.0.0
+      - FLASK_RUN_PORT=8080
+    volumes:
+      - bot_data:/app/data
+      - bot_logs:/app/logs
+      - bot_uploads:/app/uploads
+      - bot_pm2:/app/.pm2
+      - ./bot_templates:/app/bot_templates
+      - ./bot_deployments:/app/bot_deployments
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - botpanel_network
+    ports:
+      - "8080:8080"  # Local port for Cloudflare Tunnel
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/login"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Cloudflare Tunnel
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: botpanel_cloudflared
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+    networks:
+      - botpanel_network
+    depends_on:
+      - botpanel
+    volumes:
+      - ./cloudflare:/etc/cloudflared
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+
+  # Bot Deployment Service
+  bot-deployer:
+    build:
+      context: .
+      dockerfile: Dockerfile.bot-deployer
+    container_name: botpanel_deployer
+    restart: unless-stopped
+    environment:
+      - DATABASE_URL=postgresql://botpanel:${DB_PASSWORD:-secure_password_123}@postgres:5432/botpanel
+      - REDIS_URL=redis://:${REDIS_PASSWORD:-redis_password_123}@redis:6379/0
+      - DOCKER_HOST=unix:///var/run/docker.sock
+      - DEPLOYMENT_PATH=/app/bot_deployments
+      - TEMPLATE_PATH=/app/bot_templates
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - bot_deployments:/app/bot_deployments
+      - bot_templates:/app/bot_templates
+      - bot_logs:/app/logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - botpanel_network
+    privileged: true
+
+  # Redis for Bot Communication
+  bot-redis:
+    image: redis:7-alpine
+    container_name: botpanel_bot_redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --requirepass ${BOT_REDIS_PASSWORD:-bot_redis_password_123}
+    volumes:
+      - bot_redis_data:/data
+    networks:
+      - botpanel_network
+
+  # Prometheus for Bot Monitoring
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: botpanel_prometheus_cf
+    restart: unless-stopped
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/etc/prometheus/console_libraries'
+      - '--web.console.templates=/etc/prometheus/consoles'
+      - '--storage.tsdb.retention.time=200h'
+      - '--web.enable-lifecycle'
+    volumes:
+      - ./docker/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    networks:
+      - botpanel_network
+    ports:
+      - "9090:9090"  # Local access for monitoring
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+  bot_redis_data:
+    driver: local
+  bot_data:
+    driver: local
+  bot_logs:
+    driver: local
+  bot_uploads:
+    driver: local
+  bot_pm2:
+    driver: local
+  bot_deployments:
+    driver: local
+  bot_templates:
+    driver: local
+  prometheus_data:
+    driver: local
+
+networks:
+  botpanel_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.21.0.0/16

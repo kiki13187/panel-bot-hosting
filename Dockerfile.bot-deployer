@@ -1,0 +1,48 @@
+FROM python:3.11-slim
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    docker.io \
+    docker-compose \
+    git \
+    curl \
+    jq \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create app user
+RUN useradd -m -u 1000 botdeployer && \
+    mkdir -p /app/bot_deployments /app/bot_templates /app/logs && \
+    chown -R botdeployer:botdeployer /app
+
+# Set working directory
+WORKDIR /app
+
+# Copy Python requirements
+COPY requirements.txt .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Copy bot deployment system
+COPY bot_deployer/ .
+
+# Copy templates
+COPY bot_templates/ /app/bot_templates/
+
+# Set permissions
+RUN chown -R botdeployer:botdeployer /app
+
+# Switch to non-root user
+USER botdeployer
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+    CMD python -c "import docker; docker.from_env().ping()" || exit 1
+
+# Environment variables
+ENV PYTHONPATH=/app
+ENV PYTHONUNBUFFERED=1
+
+# Start command
+CMD ["python", "bot_deployer/main.py"]

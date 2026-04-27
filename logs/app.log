@@ -1,0 +1,184 @@
+2026-04-27 22:16:13,306 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.63:5000
+2026-04-27 22:16:13,307 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-27 22:16:13,307 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:16:14,762 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:16:14,770 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:16:27,315 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:27] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:27,383 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-27 22:16:29,229 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:29] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:29,916 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:29] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:30,173 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:30] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:30,412 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:30] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:37,747 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:37] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:16:37,807 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:16:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-27 22:17:11,439 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:17:11] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:17:11,995 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:17:11] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:17:56,166 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:17:56,268 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:18:00,814 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:18:02,080 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:18:02,086 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:18:59,656 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.63:5000
+2026-04-27 22:18:59,657 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-27 22:18:59,657 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:19:00,778 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:19:00,788 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:19:06,150 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:19:06] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:19:08,945 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:19:08] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:19:13,119 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:19:13] "[33mGET / HTTP/1.1[0m" 404 -
+2026-04-27 22:20:19,091 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:20:19,264 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:20:21,009 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:20:21,015 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:20:34,078 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:20:34,200 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:20:35,600 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:20:35,607 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:20:35,616 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "[32mGET / HTTP/1.1[0m" 302 -
+2026-04-27 22:20:35,636 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:20:35,764 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-04-27 22:20:35,765 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-04-27 22:20:35,825 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=wMrEeeezBmhnU3M6927p HTTP/1.1" 200 -
+2026-04-27 22:20:35,878 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:35] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-04-27 22:20:38,996 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:38] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:20:39,022 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,025 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,042 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=wMrEeeezBmhnU3M6927p HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,057 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,614 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:20:39,642 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,644 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,664 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=wMrEeeezBmhnU3M6927p HTTP/1.1[0m" 304 -
+2026-04-27 22:20:39,721 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:20:40,656 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:20:40,755 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:20:41,974 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:20:41,982 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:20:47,015 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:20:47,159 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:20:48,500 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:20:48,507 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:20:48,530 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:48] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:20:48,629 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:48] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:20:48,630 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:48] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:20:48,646 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:48] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=t4ciG2Ln38z5OB9F3rla HTTP/1.1" 200 -
+2026-04-27 22:20:48,691 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:20:48] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:20:57,550 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:20:57,659 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:20:58,957 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:20:58,962 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:21:06,022 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:06,112 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,122 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,134 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1" 200 -
+2026-04-27 22:21:06,173 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,668 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:06,692 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,695 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,712 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,734 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,960 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:06,980 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,988 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:06,999 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,048 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,159 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:07,187 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,197 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,208 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,235 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,307 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:07,326 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,328 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,341 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,367 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,479 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:07,501 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,504 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,522 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,535 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,674 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:07,698 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,702 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,721 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,751 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,808 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:07,833 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,843 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,856 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,885 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:07,979 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:07] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:08,004 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,009 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,022 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,054 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,145 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:08,174 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,182 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,200 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,242 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,297 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:21:08,335 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,339 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,358 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rGho50XsCKbUTTcUHEcf HTTP/1.1[0m" 304 -
+2026-04-27 22:21:08,370 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:21:08] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:21:55,645 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.63:5000
+2026-04-27 22:21:55,645 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-27 22:21:55,647 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:21:56,710 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:21:56,718 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:22:03,213 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:03] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:03,324 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:03] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:22:03,325 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:03] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:22:03,363 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:03] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1" 200 -
+2026-04-27 22:22:03,397 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:03] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:22:04,002 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:04] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:04,024 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:04] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:22:04,026 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:04] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:22:04,044 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:04] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1[0m" 304 -
+2026-04-27 22:22:04,061 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:04] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:22:12,664 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:12] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:12,688 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:12] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:22:12,689 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:12] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:22:12,704 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:12] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1[0m" 304 -
+2026-04-27 22:22:12,733 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:12] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:22:16,752 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:16] "[32mGET / HTTP/1.1[0m" 302 -
+2026-04-27 22:22:16,775 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:16] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:16,796 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:16] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:22:16,809 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:16] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:22:16,821 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:16] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1[0m" 304 -
+2026-04-27 22:22:19,905 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:19] "[32mGET / HTTP/1.1[0m" 302 -
+2026-04-27 22:22:19,941 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:19] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:19,968 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:19] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-04-27 22:22:19,969 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:19] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-04-27 22:22:20,081 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:20] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1" 200 -
+2026-04-27 22:22:20,136 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:20] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-04-27 22:22:26,865 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:26] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-04-27 22:22:26,890 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-04-27 22:22:26,893 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-04-27 22:22:26,925 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=IlNNq5yODmaQWATX0Gfr HTTP/1.1[0m" 304 -
+2026-04-27 22:22:26,957 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:22:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-04-27 22:22:51,940 - werkzeug - INFO -  * Detected change in 'C:\\Users\\kylia\\Downloads\\pterodactylV6\\app\\bot_panel\\app.py', reloading
+2026-04-27 22:22:52,078 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:22:53,552 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:22:53,557 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:23:51,896 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.63:5000
+2026-04-27 22:23:51,896 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-27 22:23:51,896 - werkzeug - INFO -  * Restarting with stat
+2026-04-27 22:23:52,929 - werkzeug - WARNING -  * Debugger is active!
+2026-04-27 22:23:52,936 - werkzeug - INFO -  * Debugger PIN: 652-593-943
+2026-04-27 22:23:58,852 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:23:58] "GET /login HTTP/1.1" 200 -
+2026-04-27 22:24:17,133 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:24:17] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-04-27 22:25:56,725 - werkzeug - INFO - 127.0.0.1 - - [27/Apr/2026 22:25:56] "[31m[1mPOST /login HTTP/1.1[0m" 401 -

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription - {{ org_name or 'Bot Panel' }}</title>
+  
+  <!-- Tailwind CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+    
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+    
+    body {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      min-height: 100vh;
+    }
+    
+    /* Glassmorphism effects */
+    .glass {
+      background: rgba(31, 41, 55, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .glass-dark {
+      background: rgba(17, 24, 39, 0.9);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    /* Animations */
+    .fade-in {
+      animation: fadeIn 0.5s ease-out;
+    }
+    
+    .slide-up {
+      animation: slideUp 0.6s ease-out;
+    }
+    
+    .pulse-glow {
+      animation: pulseGlow 3s infinite;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 30px rgba(99, 102, 241, 0.3); }
+      50% { box-shadow: 0 0 50px rgba(99, 102, 241, 0.6); }
+    }
+    
+    /* Button styles */
+    .btn-primary {
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+    }
+    
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+    
+    .btn-secondary {
+      background: rgba(107, 114, 128, 0.2);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(107, 114, 128, 0.3);
+      cursor: pointer;
+    }
+    
+    .btn-secondary:hover {
+      background: rgba(107, 114, 128, 0.3);
+      border-color: rgba(107, 114, 128, 0.5);
+    }
+    
+    /* Input styles */
+    .input-field {
+      background: rgba(31, 41, 55, 0.6);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: white;
+      transition: all 0.3s ease;
+      width: 100%;
+    }
+    
+    .input-field:focus {
+      outline: none;
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+      background: rgba(31, 41, 55, 0.8);
+    }
+    
+    .input-field::placeholder {
+      color: #9ca3af;
+    }
+    
+    .input-field.error {
+      border-color: #ef4444;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+    }
+    
+    /* Password strength indicator */
+    .strength-bar {
+      height: 4px;
+      border-radius: 2px;
+      margin-top: 8px;
+      transition: all 0.3s ease;
+    }
+    
+    .strength-weak { background: #ef4444; width: 33%; }
+    .strength-medium { background: #f59e0b; width: 66%; }
+    .strength-strong { background: #10b981; width: 100%; }
+    
+    /* Floating particles background */
+    .particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+    
+    .particle {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: rgba(99, 102, 241, 0.5);
+      border-radius: 50%;
+      animation: float 20s infinite linear;
+    }
+    
+    @keyframes float {
+      from {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      90% {
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-100vh) translateX(100px);
+        opacity: 0;
+      }
+    }
+    
+    /* Error message styles */
+    .error-message {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: #ef4444;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    
+    /* Success message styles */
+    .success-message {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #10b981;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    
+    /* Feature highlight */
+    .feature-card {
+      background: rgba(31, 41, 55, 0.4);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      border-radius: 8px;
+      padding: 16px;
+      transition: all 0.3s ease;
+    }
+    
+    .feature-card:hover {
+      background: rgba(31, 41, 55, 0.6);
+      border-color: rgba(99, 102, 241, 0.4);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+  <!-- Background particles -->
+  <div class="particles" id="particles"></div>
+  
+  <!-- Main container -->
+  <div class="w-full max-w-2xl z-10">
+    <!-- Logo and branding -->
+    <div class="text-center mb-8 fade-in">
+      {% if org_logo_url %}
+      <img src="{{ org_logo_url }}" alt="logo" class="w-20 h-20 rounded-2xl object-contain mx-auto mb-6 glass p-3" />
+      {% else %}
+      <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center mx-auto mb-6 pulse-glow">
+        <i class="fas fa-robot text-white text-3xl"></i>
+      </div>
+      {% endif %}
+      <h1 class="text-3xl font-bold text-white mb-2">{{ org_name or 'Bot Panel' }}</h1>
+      <p class="text-gray-400">{{ org_tagline or 'Panel de gestion Discord' }}</p>
+    </div>
+    
+    <!-- Registration form -->
+    <div class="glass-dark rounded-2xl p-8 slide-up">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl font-bold text-white mb-2">Créer un compte</h2>
+        <p class="text-gray-400">Rejoignez notre plateforme de gestion</p>
+      </div>
+      
+      <!-- Flash messages -->
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <div class="{% if category == 'error' %}error-message{% else %}success-message{% endif %} fade-in">
+              <div class="flex items-center">
+                <i class="fas fa-{% if category == 'error' %}exclamation-triangle{% else %}check-circle{% endif %} mr-2"></i>
+                {{ message }}
+              </div>
+            </div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+      
+      <form method="post" class="space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label for="username" class="block text-sm font-medium text-gray-300 mb-2">
+              <i class="fas fa-user mr-2"></i>Nom d'utilisateur *
+            </label>
+            <input 
+              type="text" 
+              id="username" 
+              name="username" 
+              required 
+              class="input-field"
+              placeholder="Choisissez un nom d'utilisateur"
+              autocomplete="username"
+              minlength="3"
+              maxlength="32"
+            >
+            <p class="text-xs text-gray-500 mt-1">3-32 caractères, lettres, chiffres et _</p>
+          </div>
+          
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">
+              <i class="fas fa-envelope mr-2"></i>Email *
+            </label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              required 
+              class="input-field"
+              placeholder="votre@email.com"
+              autocomplete="email"
+            >
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label for="password" class="block text-sm font-medium text-gray-300 mb-2">
+              <i class="fas fa-lock mr-2"></i>Mot de passe *
+            </label>
+            <div class="relative">
+              <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                required 
+                class="input-field pr-12"
+                placeholder="Choisissez un mot de passe"
+                autocomplete="new-password"
+                minlength="8"
+                onkeyup="checkPasswordStrength(this.value)"
+              >
+              <button 
+                type="button" 
+                onclick="togglePassword('password')" 
+                class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-300 transition"
+              >
+                <i class="fas fa-eye" id="passwordToggle"></i>
+              </button>
+            </div>
+            <div class="strength-bar" id="strengthBar"></div>
+            <p class="text-xs text-gray-500 mt-1">8+ caractères, majuscules, minuscules, chiffres</p>
+          </div>
+          
+          <div>
+            <label for="confirm_password" class="block text-sm font-medium text-gray-300 mb-2">
+              <i class="fas fa-lock mr-2"></i>Confirmer le mot de passe *
+            </label>
+            <div class="relative">
+              <input 
+                type="password" 
+                id="confirm_password" 
+                name="confirm_password" 
+                required 
+                class="input-field pr-12"
+                placeholder="Confirmez votre mot de passe"
+                autocomplete="new-password"
+                onkeyup="checkPasswordMatch()"
+              >
+              <button 
+                type="button" 
+                onclick="togglePassword('confirm_password')" 
+                class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-300 transition"
+              >
+                <i class="fas fa-eye" id="confirmPasswordToggle"></i>
+              </button>
+            </div>
+            <p class="text-xs text-gray-500 mt-1" id="matchMessage"></p>
+          </div>
+        </div>
+        
+        <!-- Terms and conditions -->
+        <div class="bg-gray-800 bg-opacity-50 rounded-lg p-4">
+          <label class="flex items-start text-sm text-gray-300">
+            <input type="checkbox" name="terms" required class="rounded border-gray-600 bg-gray-700 text-indigo-500 focus:ring-indigo-500 mr-3 mt-1">
+            <span>
+              J'accepte les <a href="#" class="text-indigo-400 hover:text-indigo-300 transition">conditions d'utilisation</a> 
+              et la <a href="#" class="text-indigo-400 hover:text-indigo-300 transition">politique de confidentialité</a>
+            </span>
+          </label>
+        </div>
+        
+        <!-- Submit button -->
+        <button type="submit" class="btn-primary" id="submitBtn">
+          <i class="fas fa-user-plus mr-2"></i>
+          Créer mon compte
+        </button>
+      </form>
+      
+      <!-- Login link -->
+      <div class="mt-8 text-center">
+        <p class="text-gray-400">
+          Déjà un compte ? 
+          <a href="/login" class="text-indigo-400 hover:text-indigo-300 transition font-medium">
+            Se connecter
+          </a>
+        </p>
+      </div>
+      
+      <!-- Footer -->
+      <div class="mt-8 pt-6 border-t border-gray-700 text-center">
+        <p class="text-xs text-gray-500">
+          <i class="fas fa-shield-alt mr-1"></i>
+          Inscription sécurisée • Vos données sont protégées
+        </p>
+      </div>
+    </div>
+    
+    <!-- Features section -->
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="feature-card text-center">
+        <i class="fas fa-rocket text-2xl text-indigo-400 mb-3"></i>
+        <h3 class="text-white font-semibold mb-2">Déploiement Rapide</h3>
+        <p class="text-gray-400 text-sm">Créez et déployez vos bots en quelques minutes</p>
+      </div>
+      
+      <div class="feature-card text-center">
+        <i class="fas fa-chart-line text-2xl text-green-400 mb-3"></i>
+        <h3 class="text-white font-semibold mb-2">Monitoring Avancé</h3>
+        <p class="text-gray-400 text-sm">Suivez les performances de vos bots en temps réel</p>
+      </div>
+      
+      <div class="feature-card text-center">
+        <i class="fas fa-shield-alt text-2xl text-purple-400 mb-3"></i>
+        <h3 class="text-white font-semibold mb-2">Sécurité Maximale</h3>
+        <p class="text-gray-400 text-sm">Vos bots et données sont protégés</p>
+      </div>
+    </div>
+    
+    <!-- Additional info -->
+    <div class="mt-8 text-center">
+      <p class="text-xs text-gray-500">
+        Version 1.0 • Powered by Python & Flask
+      </p>
+    </div>
+  </div>
+  
+  <script>
+    // Generate floating particles
+    function createParticles() {
+      const particlesContainer = document.getElementById('particles');
+      const particleCount = 50;
+      
+      for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.animationDelay = Math.random() * 20 + 's';
+        particle.style.animationDuration = (15 + Math.random() * 10) + 's';
+        particlesContainer.appendChild(particle);
+      }
+    }
+    
+    // Toggle password visibility
+    function togglePassword(fieldId) {
+      const passwordInput = document.getElementById(fieldId);
+      const toggleIcon = document.getElementById(fieldId + 'Toggle');
+      
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        toggleIcon.className = 'fas fa-eye-slash';
+      } else {
+        passwordInput.type = 'password';
+        toggleIcon.className = 'fas fa-eye';
+      }
+    }
+    
+    // Check password strength
+    function checkPasswordStrength(password) {
+      const strengthBar = document.getElementById('strengthBar');
+      let strength = 0;
+      
+      if (password.length >= 8) strength++;
+      if (password.match(/[a-z]/)) strength++;
+      if (password.match(/[A-Z]/)) strength++;
+      if (password.match(/[0-9]/)) strength++;
+      if (password.match(/[^a-zA-Z0-9]/)) strength++;
+      
+      strengthBar.className = 'strength-bar';
+      
+      if (strength <= 2) {
+        strengthBar.classList.add('strength-weak');
+      } else if (strength <= 3) {
+        strengthBar.classList.add('strength-medium');
+      } else {
+        strengthBar.classList.add('strength-strong');
+      }
+    }
+    
+    // Check password match
+    function checkPasswordMatch() {
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm_password').value;
+      const matchMessage = document.getElementById('matchMessage');
+      const confirmInput = document.getElementById('confirm_password');
+      
+      if (confirmPassword === '') {
+        matchMessage.textContent = '';
+        confirmInput.classList.remove('error');
+      } else if (password === confirmPassword) {
+        matchMessage.innerHTML = '<i class="fas fa-check mr-1 text-green-400"></i>Les mots de passe correspondent';
+        matchMessage.className = 'text-xs text-green-400 mt-1';
+        confirmInput.classList.remove('error');
+      } else {
+        matchMessage.innerHTML = '<i class="fas fa-times mr-1 text-red-400"></i>Les mots de passe ne correspondent pas';
+        matchMessage.className = 'text-xs text-red-400 mt-1';
+        confirmInput.classList.add('error');
+      }
+    }
+    
+    // Form validation
+    function validateForm() {
+      const username = document.getElementById('username').value;
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm_password').value;
+      
+      // Username validation
+      if (username.length < 3 || username.length > 32) {
+        showToast('Le nom d\'utilisateur doit contenir entre 3 et 32 caractères', 'error');
+        return false;
+      }
+      
+      if (!/^[a-zA-Z0-9_]+$/.test(username)) {
+        showToast('Le nom d\'utilisateur ne peut contenir que des lettres, chiffres et underscores', 'error');
+        return false;
+      }
+      
+      // Email validation
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showToast('Veuillez entrer une adresse email valide', 'error');
+        return false;
+      }
+      
+      // Password validation
+      if (password.length < 8) {
+        showToast('Le mot de passe doit contenir au moins 8 caractères', 'error');
+        return false;
+      }
+      
+      if (password !== confirmPassword) {
+        showToast('Les mots de passe ne correspondent pas', 'error');
+        return false;
+      }
+      
+      return true;
+    }
+    
+    // Add input focus effects
+    document.querySelectorAll('.input-field').forEach(input => {
+      input.addEventListener('focus', function() {
+        this.parentElement.classList.add('scale-105');
+      });
+      
+      input.addEventListener('blur', function() {
+        this.parentElement.classList.remove('scale-105');
+      });
+    });
+    
+    // Form submission
+    document.querySelector('form').addEventListener('submit', function(e) {
+      if (!validateForm()) {
+        e.preventDefault();
+        return;
+      }
+      
+      const button = document.getElementById('submitBtn');
+      button.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Création du compte...';
+      button.disabled = true;
+    });
+    
+    // Username validation on input
+    document.getElementById('username').addEventListener('input', function() {
+      const value = this.value;
+      if (value.length > 0 && !/^[a-zA-Z0-9_]+$/.test(value)) {
+        this.classList.add('error');
+      } else {
+        this.classList.remove('error');
+      }
+    });
+    
+    // Initialize particles
+    createParticles();
+    
+    // Add keyboard shortcuts
+    document.addEventListener('keydown', function(e) {
+      // Ctrl/Cmd + Enter to submit form
+      if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+        document.querySelector('form').submit();
+      }
+    });
+    
+    // Auto-focus username field
+    document.getElementById('username').focus();
+    
+    // Toast notification function
+    function showToast(message, type = 'info') {
+      const toast = document.createElement('div');
+      const bgColor = {
+        'success': 'bg-green-500',
+        'error': 'bg-red-500',
+        'warning': 'bg-yellow-500',
+        'info': 'bg-blue-500'
+      }[type] || 'bg-gray-500';
+      
+      toast.className = `fixed top-4 right-4 ${bgColor} text-white px-4 py-3 rounded-lg shadow-lg z-50 fade-in`;
+      toast.innerHTML = `
+        <div class="flex items-center">
+          <i class="fas fa-${type === 'success' ? 'check' : type === 'error' ? 'exclamation' : 'info'}-circle mr-2"></i>
+          <span>${message}</span>
+        </div>
+      `;
+      
+      document.body.appendChild(toast);
+      
+      setTimeout(() => {
+        toast.remove();
+      }, 5000);
+    }
+  </script>
+</body>
+</html>
